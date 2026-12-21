@@ -10,7 +10,7 @@ repos:
     -   id: trailing-whitespace
     -   id: check-yaml
 -   repo: https://github.com/tox-dev/pyproject-fmt
-    rev: v2.31.4
+    rev: v2.31.6
     hooks:
     -   id: pyproject-fmt
         args: [--no-generate-python-version-classifiers]
@@ -37,6 +37,6 @@ repos:
     hooks:
     -   id: flake8
 -   repo: https://github.com/pre-commit/mirrors-mypy
-    rev: v2.4.1
+    rev: v2.5.0
     hooks:
     -   id: mypy
